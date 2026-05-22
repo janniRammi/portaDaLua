@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Porto da Lua Boutique Hotel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Aboreto&family=Afacad:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <button class="menu-btn" onclick="toggleMenu()">
+            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none">
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+        </button>
+
+        <div class="logo" onclick="window.location.href='index.html'" style="cursor: pointer;">
+            <img src="img/Label/LableWhite.png" alt="Porto da Lua Boutique Hotel" class="nav-logo-img">
+        </div>
+
+        <div class="nav-right">
+            <div class="language-selector">
+                ENGLISH
+            </div>
+            <!-- Wait, the menu bar actually has just "ENGLISH" or a globe icon according to images. We will style it. -->
+            <!-- But we will stick to the text in image 1 or globe in image 5. -->
+        </div>
+    </header>
+
+    <!-- Scrolled Navbar -->
+    <header class="navbar-scrolled" id="scrolledNavbar">
+        <button class="menu-btn" onclick="toggleMenu()">
+            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none">
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+        </button>
+
+        <div class="logo" onclick="window.location.href='index.html'" style="cursor: pointer;">
+            <img src="img/Label/lableBlue.png" alt="Porto da Lua Boutique Hotel" class="nav-logo-img">
+        </div>
+
+        <div class="nav-right">
+            <div class="language-dropdown">
+                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                    <path
+                        d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                    </path>
+                </svg>
+                <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="1.5" fill="none"
+                    style="margin-left: 5px;">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+            </div>
+            <button onclick="window.location.href='rooms.html'" class="nav-book-btn">BOOK</button>
+        </div>
+    </header> <!-- Menu Overlay -->
+    <div class="menu-overlay" id="menuOverlay">
+        <button class="close-menu" onclick="toggleMenu()">✕</button>
+        <div class="menu-left">
+            <nav class="menu-links">
+                <a href="rooms.html">Rooms</a>
+                <a href="discover.html">Discover Praia do Forte</a>
+                <a href="restaurants.html">Our Restaurant</a>
+                <a href="map.html">Map</a>
+                <a href="#">Gallery</a>
+                <a href="about.html">About Us</a>
+                <button onclick="window.location.href='rooms.html'" class="menu-book-btn">BOOK</button>
+            </nav>
+        </div>
+        <div class="menu-right">
+            <img src="img/Label/lableBlue.png" alt="Porto da Lua" class="menu-logo" onclick="window.location.href='index.html'" style="cursor: pointer;">
+            <div class="menu-address">
+                <p>Praia do fote | Bahia</p>
+                <p>+55 71 3676 11 55</p>
+                <p>reservas@portodalua.com.br</p>
+                <p>CONDOMÍNIO ALDEIA DOS PESCADORES.<br>
+                    RUA MARTINS PESCADOR, LOTE 06<br>
+                    PRAIA DO FORTE - MATA DE SÃO JOÃO - BA<br>
+                    CEP 48280-000</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero bg-image" style="background-image: url('img/landingPage/WhereCalm copy 2.png');">
+        <h1 class="hero-title">WHERE CALM<br>MEETS THE SEA</h1>
+        <button onclick="window.location.href='rooms.html'" class="hero-book-btn">BOOK</button>
+    </section>
+
+    <!-- Info Section -->
+    <section class="info-section">
+        <h2 class="section-title">RIGHT ON THE BEACH</h2>
+        <div class="info-image">
+            <img src="img/landingPage/rightOnTheBeach copy 2.png" alt="Right on the beach">
+        </div>
+        <h2 class="section-title">PURE BRAZIL</h2>
+        <p class="body-text text-center">
+            PORTO DA LUA BOUTIQUE HOTEL<br>
+            IS A CHARMING BEACHFRONT<br>
+            HOTEL LOCATED IN THE HEART OF<br>
+            PRAIA DO FORTE. KNOWN FOR ITS<br>
+            UNIQUE TROPICAL ARCHITECTURE<br>
+            AND INTIMATE ATMOSPHERE.
+        </p>
+    </section>
+
+    <!-- Rooms Section -->
+    <section class="overlap-banner" style="background-image: url('img/landingPage/RelaxedLivinRefinedByTheOcean.png');">
+        <h2 class="overlap-title">RELAXED<br>LIVING,<br>REFINED BY<br>THE OCEAN</h2>
+        <div class="overlap-card left">
+            <div class="overlap-card-title">ROOMS</div>
+            <p>Our accommodations are designed for comfort by the sea. Ground-floor rooms offer direct beach access,
+                first-floor rooms feature hammocks, ocean views and sea breezes, while mezzanine rooms offer privacy,
+                views, and total tranquility.</p>
+            <div class="btn-container">
+                <button class="explore-btn" onclick="window.location.href='rooms.html'">EXPLORE</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Discover Section -->
+    <section class="discover-section">
+        <h2 class="discover-title">DISCOVER PRAIA DO FORTE</h2>
+        <div class="card-container">
+                <div class="card">
+                    <div class="image-box">
+                        <img src="img/Discover/BeachGuide.png" alt="Tropical Beach">
+                    </div>
+                    <div class="label">Beach</div>
+                </div>
+
+                <div class="card">
+                    <div class="image-box">
+                        <img src="img/Discover/whaleWatching.png" alt="Whale Tail">
+                    </div>
+                    <div class="label">Activities</div>
+                </div>
+
+                <div class="card">
+                    <div class="image-box">
+                        <img src="img/Discover/SalvadorTour.png" alt="Coastal Harbor">
+                    </div>
+                    <div class="label">Tours</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Restaurant Section -->
+    <section class="overlap-banner" style="background-image: url('img/landingPage/aTasteOf.png');">
+        <h2 class="overlap-title centered">A TASTE OF BAHIA<br>BY THE SEA</h2>
+        <div class="overlap-card right">
+            <div class="overlap-card-title">RESTAURANT</div>
+            <p>Indulge in beachfront dining where tropical freshness meets rich culinary tradition. At Porto da Lua,
+                Bahia, Mediterranean, and international flavors come together in a refined and authentic experience.</p>
+            <div class="btn-container">
+                <button class="explore-btn" onclick="window.location.href='restaurants.html'">EXPLORE</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Divider Section -->
+    <section class="cta-divider">
+        <h2>EXPLORE PORTO DA LUA</h2>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer footer-light">
+        <div class="footer-column">
+            <h3 class="footer-heading">ADDRESS</h3>
+            <p>R. do Martim Pescador - Açu da Torre,<br>Mata de São João - BA, 48280-000</p>
+
+            <h3 class="footer-heading" style="margin-top: 30px;">CONTACT</h3>
+            <p>Phone:+55 71 3676 1155<br>WhatsApp: + 55 71 99625 8326<br>Email: reservas@portodalua.com.br</p>
+        </div>
+        <div class="footer-column">
+            <h3 class="footer-heading">CONTACT HOURS</h3>
+            <p>Monday-Friday 8:00-17:00<br>Saturday 8:00-12:00</p>
+
+            <h3 class="footer-heading" style="margin-top: 30px;">SOCIALS</h3>
+            <p>Instagram: @portodaluaboutiquehotel<br>Facebook: @Porto da Lua Boutique Hotel - Praia do Forte</p>
+        </div>
+        <div class="footer-column footer-logo-col" onclick="window.location.href='index.html'" style="cursor: pointer;">
+            <img src="img/Label/lableBlue.png" alt="Porto da Lua Boutique Hotel" class="footer-logo">
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('menuOverlay').classList.toggle('active');
+        }
+
+        window.addEventListener('scroll', function () {
+            var navbar = document.getElementById('scrolledNavbar');
+            if (window.scrollY > 150) {
+                navbar.classList.add('active');
+            } else {
+                navbar.classList.remove('active');
+            }
+        });
+    </script>
+</body>
+
+</html>

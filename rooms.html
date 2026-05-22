@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooms & Suites - Porto da Lua</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts for typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Aboreto&family=Afacad:wght@400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar" id="mainNavbar">
+        <button class="menu-btn" onclick="toggleMenu()">
+            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none">
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+        </button>
+
+        <div class="logo" onclick="window.location.href='index.html'" style="cursor: pointer;">
+            <img src="img/Label/LableWhite.png" alt="Porto da Lua Boutique Hotel" class="nav-logo-img">
+        </div>
+
+        <div class="nav-right">
+            <div class="language-dropdown">
+                ENGLISH
+            </div>
+        </div>
+    </header>
+    <!-- Scrolled Navbar -->
+    <header class="navbar-scrolled" id="scrolledNavbar">
+        <button class="menu-btn" onclick="toggleMenu()">
+            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none">
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+        </button>
+
+        <div class="logo" onclick="window.location.href='index.html'" style="cursor: pointer;">
+            <img src="img/Label/lableBlue.png" alt="Porto da Lua Boutique Hotel" class="nav-logo-img">
+        </div>
+
+        <div class="nav-right">
+            <div class="language-dropdown">
+                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                    <path
+                        d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                    </path>
+                </svg>
+                <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="1.5" fill="none"
+                    style="margin-left: 5px;">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+            </div>
+            <button class="nav-book-btn" onclick="window.location.href='rooms.html'">BOOK</button>
+        </div>
+    </header>
+    <!-- Menu Overlay -->
+    <div class="menu-overlay" id="menuOverlay">
+        <button class="close-menu" onclick="toggleMenu()">✕</button>
+        <div class="menu-left">
+            <nav class="menu-links">
+                <a href="rooms.html">Rooms</a>
+                <a href="discover.html">Discover Praia do Forte</a>
+                <a href="restaurants.html">Our Restaurant</a>
+                <a href="map.html">Map</a>
+                <a href="#">Gallery</a>
+                <a href="about.html">About Us</a>
+                <button class="menu-book-btn" onclick="window.location.href='rooms.html'">BOOK</button>
+            </nav>
+        </div>
+        <div class="menu-right">
+            <img src="img/Label/lableBlue.png" alt="Porto da Lua" class="menu-logo" onclick="window.location.href='index.html'" style="cursor: pointer;">
+        </div>
+    </div>
+
+
+    <!-- Hero Section -->
+    <section class="hero bg-image" style="background-image: url('img/rooms/start.png'); height: 90vh;">
+        <h1 class="hero-title" style="letter-spacing: 5px;">ROOMS</h1>
+    </section>
+
+    <!-- Intro Text Section -->
+    <section class="info-section">
+        <h2 class="section-title">OUR ROOMS & SUITES</h2>
+        <div
+            style="width: 100%; max-width: 600px; height: 1px; background-color: rgba(28, 58, 94, 0.4); margin: 30px auto;">
+        </div>
+        <p class="body-text text-center">
+            Descubra um espaço pensado para o seu conforto e tranquilidade. Os nossos quartos combinam design elegante
+            com materiais naturais, criando uma atmosfera acolhedora e relaxante.<br><br>
+            Cada quarto foi cuidadosamente concebido para oferecer uma experiência equilibrada entre simplicidade e
+            sofisticação, com detalhes que refletem a ligação à natureza e ao ambiente envolvente. A luz natural, os
+            tons suaves e os elementos orgânicos criam um refúgio perfeito para descansar.<br><br>
+            Seja para uma estadia curta ou prolongada, os nossos quartos convidam a desacelerar, relaxar e desfrutar de
+            cada momento com conforto e autenticidade.
+        </p>
+    </section>
+
+    <!-- 01: The Royal Suite -->
+    <section class="experience-block layout-left">
+        <div class="exp-container">
+            <div class="exp-image">
+                <img src="img/rooms/r1.jpg" alt="The Royal Suite">
+            </div>
+            <div class="exp-content">
+                <span class="exp-subtitle">01</span>
+                <h2 class="exp-title" style="margin-bottom: 5px;">THE ROYAL SUITE</h2>
+                <div style="font-size: 13px; font-weight: 600; letter-spacing: 1px; margin-bottom: 25px;">95 m² • Full
+                    Frontal Ocean & Reef View • $500 / night</div>
+
+                <p>The crown jewel of Porto da Lua. This expansive suite offers an unparalleled 270-degree view of the
+                    Atlantic reef. It combines historical architectural significance with modern tropical luxury, making
+                    it the ultimate choice for those seeking space and prestige.</p>
+
+                <ul style="padding-left: 20px; font-size: 14px; margin-bottom: 5px; opacity: 0.9;">
+                    <li>Former personal studio of architect Wilson Reis Netto</li>
+                    <li>Expansive glass fronts & premium local artwork</li>
+                    <li>Private panoramic terrace</li>
+                </ul>
+
+                <span class="room-tags">EXCLUSIVE LUXURY / ARCHITECTURE LOVERS</span>
+
+                <button class="room-book-btn" onclick="window.location.href='booking.html'">BOOK THE ROOM</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 02: Honeymoon Suite -->
+    <section class="experience-block layout-right">
+        <div class="exp-container">
+            <div class="exp-image">
+                <img src="img/rooms/r2.jpg" alt="Honeymoon Suite">
+            </div>
+            <div class="exp-content theme-light-blue">
+                <span class="exp-subtitle" style="border-bottom-color: rgba(28, 58, 94, 0.4);">02</span>
+                <h2 class="exp-title" style="margin-bottom: 5px;">HONEYMOON SUITE</h2>
+                <div style="font-size: 13px; font-weight: 600; letter-spacing: 1px; margin-bottom: 25px;">75 m² • Ocean
+                    & Reef View • $400 / night</div>
+
+                <p>Experience true coastal romance. The Honeymoon Suite has been intimately designed to harbor love
+                    stories by the sea, offering unparalleled privacy, deep red tropical accents, and soothing ocean
+                    sounds filtering through wide open beachfront windows.</p>
+
+                <ul style="padding-left: 20px; font-size: 14px; margin-bottom: 5px; opacity: 0.9;">
+                    <li>1 Full Bed (Extra bed on request)</li>
+                    <li>Minibar with complimentary drinks</li>
+                    <li>Private beachfront balcony</li>
+                </ul>
+
+                <span class="room-tags">BRIDAL SPECIAL / ROMANCE</span>
+
+                <button class="room-book-btn" onclick="window.location.href='booking.html'">BOOK THE ROOM</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 03: Full Moon Suite -->
+    <section class="experience-block layout-left">
+        <div class="exp-container">
+            <div class="exp-image">
+                <img src="img/rooms/r3.jpg" alt="Full Moon Suite">
+            </div>
+            <div class="exp-content">
+                <span class="exp-subtitle">03</span>
+                <h2 class="exp-title" style="margin-bottom: 5px;">FULL MOON SUITE</h2>
+                <div style="font-size: 13px; font-weight: 600; letter-spacing: 1px; margin-bottom: 25px;">60 m² •
+                    Panoramic Ocean View • $350 / night</div>
+
+                <p>Located on the upper floors ensuring the greatest visibility of night skies and glowing tides.
+                    Designed for couples who cherish absolute serenity enveloped by the rhythm of Bahia's tides.</p>
+
+                <ul style="padding-left: 20px; font-size: 14px; margin-bottom: 5px; opacity: 0.9;">
+                    <li>King size double bed overlooking the reef</li>
+                    <li>Air-conditioned climate control</li>
+                    <li>Elevated Private Terrace</li>
+                </ul>
+
+                <span class="room-tags">PANORAMIC VIEWS / SERENITY</span>
+
+                <button class="room-book-btn" onclick="window.location.href='booking.html'">BOOK THE ROOM</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 04: Penthouse Suite -->
+    <section class="experience-block layout-right">
+        <div class="exp-container">
+            <div class="exp-image">
+                <img src="img/rooms/r4.jpg" alt="Penthouse Suite">
+            </div>
+            <div class="exp-content theme-light-blue">
+                <span class="exp-subtitle" style="border-bottom-color: rgba(28, 58, 94, 0.4);">04</span>
+                <h2 class="exp-title" style="margin-bottom: 5px;">PENTHOUSE SUITE</h2>
+                <div style="font-size: 13px; font-weight: 600; letter-spacing: 1px; margin-bottom: 25px;">110 m² • Top
+                    Floor Estate Level • $600 / night</div>
+
+                <p>The peak of Porto da Lua hospitality. Capturing the entire loft area to provide sprawling social
+                    zones infused with abundant natural lighting, artisanal roofing structures, and supreme comfort.</p>
+
+                <ul style="padding-left: 20px; font-size: 14px; margin-bottom: 5px; opacity: 0.9;">
+                    <li>Separate living and sleeping quarters</li>
+                    <li>Exclusive Top-floor elevation</li>
+                    <li>VIP Welcome amenities</li>
+                </ul>
+
+                <span class="room-tags">PREMIUM HOSPITALITY / LOFT DESIGN</span>
+
+                <button class="room-book-btn" onclick="window.location.href='booking.html'">BOOK THE ROOM</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 05: Standard Boutique Room -->
+    <section class="experience-block layout-left">
+        <div class="exp-container">
+            <div class="exp-image">
+                <img src="img/rooms/r5.jpg" alt="Standard Boutique Room">
+            </div>
+            <div class="exp-content">
+                <span class="exp-subtitle">05</span>
+                <h2 class="exp-title" style="margin-bottom: 5px;">STANDARD BOUTIQUE ROOM</h2>
+                <div style="font-size: 13px; font-weight: 600; letter-spacing: 1px; margin-bottom: 25px;">40 m² •
+                    Partial Ocean & Garden View • $200 / night</div>
+
+                <p>An effortlessly chic offering that wraps all the boutique magic of Porto da Lua into a cozy,
+                    intimately integrated space facing our lush tropical gardens and whispering coastal palms.</p>
+
+                <ul style="padding-left: 20px; font-size: 14px; margin-bottom: 5px; opacity: 0.9;">
+                    <li>Plush Queen size setup</li>
+                    <li>Direct Garden access</li>
+                    <li>Handwoven hammocks included</li>
+                </ul>
+
+                <span class="room-tags">CHARMING ESCAPE / GARDEN VIEW</span>
+
+                <button class="room-book-btn" onclick="window.location.href='booking.html'">BOOK THE ROOM</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 06: Spa Bath Room -->
+    <section class="experience-block layout-right">
+        <div class="exp-container">
+            <div class="exp-image">
+                <img src="img/rooms/r6.jpg" alt="Spa Bath Room">
+            </div>
+            <div class="exp-content theme-light-blue">
+                <span class="exp-subtitle" style="border-bottom-color: rgba(28, 58, 94, 0.4);">06</span>
+                <h2 class="exp-title" style="margin-bottom: 5px;">SPA BATH ROOM</h2>
+                <div style="font-size: 13px; font-weight: 600; letter-spacing: 1px; margin-bottom: 25px;">55 m² • Ocean
+                    View & Spa • $280 / night</div>
+
+                <p>Cleanse the soul in absolute luxury. Featuring its own dedicated, glass-enclosed spa tub allowing you
+                    to soak away physical stress while visually soaking in the majestic Brazilian shorebreak.</p>
+
+                <ul style="padding-left: 20px; font-size: 14px; margin-bottom: 5px; opacity: 0.9;">
+                    <li>In-room grand circular soaking tub</li>
+                    <li>Curated bath salts & spa accessories</li>
+                    <li>Unobstructed oceanfront window views</li>
+                </ul>
+
+                <span class="room-tags">WELLNESS / RELAXATION</span>
+
+                <button class="room-book-btn" onclick="window.location.href='booking.html'">BOOK THE ROOM</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ending Panoramic -->
+    <img src="img/rooms/ending.png" alt="Beautiful Beachfront" style="width: 100%; display: block; object-fit: cover;">
+
+    <!-- Footer -->
+    <footer class="site-footer footer-dark">
+        <div class="footer-column">
+            <h3 class="footer-heading">ADDRESS</h3>
+            <p>R. do Martim Pescador - Açu da Torre,<br>Mata de São João - BA, 48280-000</p>
+
+            <h3 class="footer-heading" style="margin-top: 30px;">CONTACT</h3>
+            <p>Phone:+55 71 3676 1155<br>WhatsApp: + 55 71 99625 8326<br>Email: reservas@portodalua.com.br</p>
+        </div>
+        <div class="footer-column">
+            <h3 class="footer-heading">CONTACT HOURS</h3>
+            <p>Monday-Friday 8:00-17:00<br>Saturday 8:00-12:00</p>
+
+            <h3 class="footer-heading" style="margin-top: 30px;">SOCIALS</h3>
+            <p>Instagram: @portodaluaboutiquehotel<br>Facebook: @Porto da Lua Boutique Hotel - Praia do Forte</p>
+        </div>
+        <div class="footer-column footer-logo-col" onclick="window.location.href='index.html'" style="cursor: pointer;">
+            <img src="img/Label/lableBlue.png" alt="Porto da Lua Boutique Hotel" class="footer-logo">
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('menuOverlay').classList.toggle('active');
+        }
+
+        window.addEventListener('scroll', function () {
+            var navbar = document.getElementById('scrolledNavbar');
+            if (window.scrollY > 150) {
+                navbar.classList.add('active');
+            } else {
+                navbar.classList.remove('active');
+            }
+        });
+    </script>
+</body>
+
+</html>

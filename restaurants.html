@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Restaurant - Porto da Lua Boutique Hotel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Aboreto&family=Afacad:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Navbar -->
+    <header class="navbar" id="mainNavbar">
+        <button class="menu-btn" onclick="toggleMenu()">
+            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none">
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+        </button>
+        
+        <div class="logo" onclick="window.location.href='index.html'" style="cursor: pointer;">
+            <img src="img/Label/LableWhite.png" alt="Porto da Lua Boutique Hotel" class="nav-logo-img">
+        </div>
+
+        <div class="nav-right">
+            <div class="language-dropdown">
+                ENGLISH
+            </div>
+        </div>
+    </header>
+
+    <!-- Scrolled Navbar -->
+    <header class="navbar-scrolled" id="scrolledNavbar">
+        <button class="menu-btn" onclick="toggleMenu()">
+            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none">
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+        </button>
+        
+        <div class="logo" onclick="window.location.href='index.html'" style="cursor: pointer;">
+            <img src="img/Label/lableBlue.png" alt="Porto da Lua Boutique Hotel" class="nav-logo-img">
+        </div>
+
+        <div class="nav-right">
+            <div class="language-dropdown">
+                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+                <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="1.5" fill="none" style="margin-left: 5px;">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+            </div>
+            <button class="nav-book-btn" onclick="window.location.href='rooms.html'">BOOK</button>
+        </div>
+    </header>
+
+    <!-- Menu Overlay -->
+    <div class="menu-overlay" id="menuOverlay">
+        <button class="close-menu" onclick="toggleMenu()">✕</button>
+        <div class="menu-left">
+            <nav class="menu-links">
+                <a href="rooms.html">Rooms</a>
+                <a href="discover.html">Discover Praia do Forte</a>
+                <a href="restaurants.html">Our Restaurant</a>
+                <a href="map.html">Map</a>
+                <a href="#">Gallery</a>
+                <a href="about.html">About Us</a>
+                <button class="menu-book-btn" onclick="window.location.href='rooms.html'">BOOK</button>
+            </nav>
+        </div>
+        <div class="menu-right">
+            <img src="img/Label/lableBlue.png" alt="Porto da Lua" class="menu-logo" onclick="window.location.href='index.html'" style="cursor: pointer;">
+            <div class="menu-address">
+                <p>Praia do fote | Bahia</p>
+                <p>+55 71 3676 11 55</p>
+                <p>reservas@portodalua.com.br</p>
+                <p>CONDOMÍNIO ALDEIA DOS PESCADORES.<br>
+                RUA MARTINS PESCADOR, LOTE 06<br>
+                PRAIA DO FORTE - MATA DE SÃO JOÃO - BA<br>
+                CEP 48280-000</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero bg-image" style="background-image: url('img/restaurant/start.png');">
+        <h1 class="hero-title" style="color: var(--color-bg-light); text-shadow: 2px 2px 8px rgba(0,0,0,0.6); font-size: 3.5rem;">CULINARY EXPERIENCES</h1>
+    </section>
+
+    <!-- Intro Section -->
+    <section class="restaurant-intro">
+        <h2 class="section-title">NATURAL. FRESH. LOCAL.</h2>
+        <p class="body-text">
+            Bem-vindo a um lugar onde a simplicidade encontra o sabor. A nossa cozinha inspira-se na natureza e na riqueza dos ingredientes locais, criando pratos autênticos, frescos e cheios de vida.<br><br>
+            Do pequeno-almoço ao jantar, focamo-nos no essencial: produtos frescos, cuidadosamente selecionados de produtores locais, preparados com respeito pela tradição e pelo sabor. Cada prato reflete a nossa paixão por uma cozinha natural e por uma experiência gastronómica descontraída e genuína.<br>
+            Venha descobrir a essência da boa comida — fresca, local e natural.
+        </p>
+    </section>
+
+    <!-- Experience 1: Breakfast -->
+    <section class="experience-block layout-left">
+        <div class="exp-container">
+            <div class="exp-image">
+                <img src="img/restaurant/Breakfast.jpg" alt="Breakfast Buffet">
+            </div>
+            <div class="exp-content">
+                <span class="exp-subtitle">CAFÉ DE MANHA</span>
+                <h2 class="exp-title">BREAKFAST</h2>
+                <p>Comece o seu dia da melhor forma com o nosso delicioso pequeno-almoço. Oferecemos uma seleção variada de opções frescas e saborosas, preparadas com ingredientes de alta qualidade.</p>
+                <p>Desfrute de pães acabados de sair do forno, croissants crocantes, frutas frescas da época e iogurtes naturais. Para quem prefere algo mais consistente, temos ovos preparados ao seu gosto, queijos selecionados e opções quentes que vão aquecer a sua manhã.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience 2: Lunch -->
+    <section class="experience-block layout-right">
+        <div class="exp-container">
+            <div class="exp-image">
+                <img src="img/restaurant/Lunch.jpg" alt="Lunch">
+            </div>
+            <div class="exp-content theme-light-blue">
+                <span class="exp-subtitle">ALMOÇO</span> 
+                <h2 class="exp-title">LUNCH</h2>
+                <p>Descubra o prazer de um almoço delicioso num ambiente acolhedor. O nosso menu de almoço combina sabores frescos e ingredientes selecionados para criar pratos equilibrados e cheios de sabor.</p>
+                <p>Desde saladas leves e coloridas até pratos quentes cuidadosamente preparados, oferecemos opções para todos os gostos. Seja para uma pausa rápida ou um momento de descontração, o nosso almoço é pensado para satisfazer e surpreender.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience 3: Dinner -->
+    <section class="experience-block layout-left">
+        <div class="exp-container">
+            <div class="exp-image">
+                <img src="img/restaurant/Dinner.jpg" alt="Dinner">
+            </div>
+            <div class="exp-content">
+                <span class="exp-subtitle">CAFE DE MANHA</span> 
+                <h2 class="exp-title">DINNER</h2>
+                <p>Deixe-se envolver por uma experiência gastronómica única ao jantar. O nosso menu combina criatividade e tradição, com pratos cuidadosamente elaborados para proporcionar momentos inesquecíveis.</p>
+                <p>Utilizamos ingredientes frescos e de alta qualidade para criar sabores intensos e equilibrados, desde entradas delicadas até pratos principais sofisticados e sobremesas irresistíveis.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience 4: Masonry Split -->
+    <section class="restaurant-split">
+        <div class="split-col">
+            <div class="split-text-block">
+                <h2 class="split-title">ENJOYMENT MEETS<br>BEACH</h2>
+                <p>Aqui, a vista não é apenas um detalhe — é parte essencial da experiência. Imagine desfrutar da sua refeição com vista direta para a praia, onde o mar se estende até ao horizonte e a brisa suave acompanha cada momento.</p>
+                <p>Ao longo do dia, a luz natural transforma o ambiente, criando diferentes cenários enquanto saboreia pratos frescos e locais com o som relaxante das ondas ao fundo. De manhã, a tranquilidade inspira. Ao almoço, o brilho do sol torna tudo mais vibrante. E ao jantar, o pôr do sol pinta o céu com cores inesquecíveis.</p>
+                <p>Comer aqui é mais do que uma refeição — é uma experiência completa entre natureza, sabor e mar.</p>
+            </div>
+            <div class="split-image">
+                <img src="img/restaurant/EnjoymentMeetsBeach.png" alt="Beach Drink"> 
+            </div>
+        </div>
+        <div class="split-col">
+            <div class="split-image">
+                <img src="img/restaurant/CalmnessAtTheOcean.png" alt="Ocean Window"> 
+            </div>
+            <div class="split-text-block">
+                <h2 class="split-title">CALMNESS AT THE<br>OCEAN</h2>
+                <p>Aqui, o sabor do mar encontra a simplicidade da natureza. Imagine saborear ameijoas frescas mesmo à beira do oceano, com a vista aberta para o horizonte e a brisa salgada a acompanhar cada momento.</p>
+                <p>Preparadas com ingredientes naturais e locais, as nossas ameijoas destacam o melhor da cozinha costeira — frescas, aromáticas e cheias de sabor. O som das ondas e a atmosfera descontraída tornam cada prato ainda mais especial.</p>
+                <p>Seja ao almoço sob o sol ou ao jantar com o pôr do sol como cenário, cada momento convida a desfrutar do essencial: boa comida, mar e tranquilidade.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ending Photo -->
+    <img src="img/restaurant/ending.jpg" alt="Porto da Lua Experience" style="width: 100%; height: 60vh; object-fit: cover; display: block;">
+
+    <!-- Footer -->
+    <footer class="site-footer footer-light-blue">
+        <div class="footer-column">
+            <h3 class="footer-heading">ADDRESS</h3>
+            <p>R. do Martim Pescador - Açu da Torre,<br>Mata de São João - BA, 48280-000</p>
+            
+            <h3 class="footer-heading" style="margin-top: 30px;">CONTACT</h3>
+            <p>Phone:+55 71 3676 1155<br>WhatsApp: + 55 71 99625 8326<br>Email: reservas@portodalua.com.br</p>
+        </div>
+        <div class="footer-column">
+            <h3 class="footer-heading">CONTACT HOURS</h3>
+            <p>Monday-Friday 8:00-17:00<br>Saturday 8:00-12:00</p>
+            
+            <h3 class="footer-heading" style="margin-top: 30px;">SOCIALS</h3>
+            <p>Instagram: @portodaluaboutiquehotel<br>Facebook: @Porto da Lua Boutique Hotel - Praia do Forte</p>
+        </div>
+        <div class="footer-column footer-logo-col" onclick="window.location.href='index.html'" style="cursor: pointer;">
+            <img src="img/Label/lableBlue.png" alt="Porto da Lua Boutique Hotel" class="footer-logo">
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('menuOverlay').classList.toggle('active');
+        }
+
+        window.addEventListener('scroll', function() {
+            var navbar = document.getElementById('scrolledNavbar');
+            if (window.scrollY > 150) {
+                navbar.classList.add('active');
+            } else {
+                navbar.classList.remove('active');
+            }
+        });
+    </script>
+</body>
+</html>

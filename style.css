@@ -1,0 +1,1066 @@
+:root {
+    --font-heading: 'Aboreto', cursive;
+    --font-body: 'Afacad', sans-serif;
+
+    --color-bg-light: #FFFDED;
+    --color-bg-dark: #596237;
+    --color-accent: #F3EEB9;
+    --color-blue-dark: #153257;
+    /* Extracted approximate logo blue */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--color-bg-light);
+    color: var(--color-blue-dark);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+.nav-logo {
+    font-family: var(--font-heading);
+    font-weight: 400;
+}
+
+/* Navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    z-index: 50;
+    background: transparent;
+    color: #fff;
+    /* Adjust depending on header styling. First image shows translucent dark. */
+}
+
+.menu-btn {
+    background: none;
+    border: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+.logo {
+    font-family: var(--font-heading);
+    font-size: 24px;
+    letter-spacing: 2px;
+}
+
+.nav-right {
+    font-family: var(--font-body);
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+/* Scrolled Navbar */
+.navbar-scrolled {
+    position: fixed;
+    top: -100px;
+    /* Hidden initially */
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    z-index: 50;
+    background: #ffffff;
+    color: var(--color-blue-dark);
+    transition: top 0.3s ease-in-out;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    /* very subtle shadow */
+}
+
+.navbar-scrolled.active {
+    top: 0;
+}
+
+.nav-logo-img {
+    height: 40px;
+    width: auto;
+}
+
+.language-dropdown {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.nav-book-btn {
+    background-color: var(--color-blue-dark);
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    font-family: var(--font-body);
+    font-size: 14px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    margin-left: 20px;
+}
+
+.navbar-scrolled .nav-right {
+    display: flex;
+    align-items: center;
+}
+
+/* Common Background Image wrapper */
+.bg-image {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    width: 100%;
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-title {
+    color: var(--color-accent);
+    font-size: clamp(2rem, 5vw, 4.5rem);
+    line-height: 1.2;
+    letter-spacing: 4px;
+    margin-bottom: 40px;
+    z-index: 2;
+}
+
+.hero-book-btn {
+    background-color: var(--color-blue-dark);
+    color: white;
+    border: none;
+    padding: 12px 40px;
+    font-family: var(--font-body);
+    font-size: 14px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+/* Info Section */
+.info-section {
+    padding: 100px 20px;
+    background-color: var(--color-bg-light);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+}
+
+.section-title {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    color: var(--color-blue-dark);
+    text-align: center;
+    letter-spacing: 4px;
+}
+
+.info-image img {
+    max-width: 100%;
+    width: 500px;
+    height: auto;
+    object-fit: cover;
+}
+
+.body-text {
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--color-bg-dark);
+    /* Using dark green or blue for text */
+    max-width: 600px;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* Restaurant Section */
+.restaurant-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 15vh;
+}
+
+.restaurant-section .hero-title {
+    color: var(--color-bg-light);
+    /* Off-white for taste of bahia text */
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.restaurant-card {
+    background-color: var(--color-bg-light);
+    padding: 40px;
+    width: 90%;
+    max-width: 450px;
+    position: absolute;
+    bottom: 50px;
+    right: 5vw;
+    z-index: 2;
+    text-align: center;
+}
+
+.restaurant-card .body-text {
+    color: var(--color-blue-dark);
+    font-size: 14px;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.explore-btn {
+    background-color: #A9CAE1;
+    /* Light blue seen in button */
+    color: var(--color-blue-dark);
+    border: none;
+    padding: 10px 30px;
+    font-family: var(--font-body);
+    cursor: pointer;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.explore-btn:hover {
+    background-color: var(--color-blue-dark);
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.bottom-green-bar {
+    height: 80px;
+    background-color: var(--color-bg-dark);
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    z-index: 1;
+}
+
+/* Rooms Section */
+.rooms-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.rooms-content {
+    text-align: center;
+    z-index: 2;
+    margin-bottom: 20vh;
+}
+
+.rooms-content .hero-title {
+    color: var(--color-bg-light);
+    font-size: clamp(1.8rem, 4vw, 3.5rem);
+    text-transform: uppercase;
+}
+
+.bottom-green-bar-large {
+    height: 250px;
+    background-color: var(--color-bg-dark);
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    z-index: 1;
+}
+
+/* Menu Overlay */
+.menu-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: transparent;
+    z-index: 100;
+    display: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.menu-overlay.active {
+    display: flex;
+    opacity: 1;
+}
+
+.close-menu {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 101;
+}
+
+.menu-left {
+    flex: 1;
+    background-image: url('img/menu/menu.png');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 8vw;
+}
+
+.menu-left::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    /* dark overlay */
+    z-index: 1;
+}
+
+.menu-links {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.menu-links a {
+    color: var(--color-bg-light);
+    text-decoration: none;
+    font-family: var(--font-heading);
+    font-size: clamp(1.5rem, 3vw, 3rem);
+}
+
+.menu-book-btn {
+    align-self: flex-start;
+    background-color: var(--color-blue-dark);
+    color: white;
+    border: none;
+    padding: 12px 40px;
+    font-family: var(--font-body);
+    font-size: 16px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.menu-right {
+    flex: 0 0 40%;
+    background-color: var(--color-bg-light);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    text-align: center;
+}
+
+.menu-logo {
+    max-width: 200px;
+    margin-bottom: 40px;
+}
+
+.menu-address {
+    color: var(--color-blue-dark);
+    font-size: 14px;
+    line-height: 2;
+}
+
+.menu-address p {
+    margin-bottom: 20px;
+}
+
+/* Footer Section */
+.site-footer {
+    background-color: var(--color-bg-light);
+    color: var(--color-bg-dark);
+    padding: 60px 40px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-heading {
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    color: var(--color-bg-dark);
+}
+
+.footer-column p {
+    color: var(--color-bg-dark);
+    margin-bottom: 5px;
+}
+
+.footer-logo-col {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.footer-logo {
+    max-width: 250px;
+    /* Apply a CSS filter to turn the blue/white logo into the dark olive green #596237 */
+    filter: brightness(0) saturate(100%) invert(35%) sepia(8%) saturate(1519%) hue-rotate(36deg) brightness(97%) contrast(85%);
+}
+
+/* Discover Page Specific Styles */
+.discover-intro {
+    padding: 100px 40px;
+    background-color: var(--color-bg-light);
+    text-align: center;
+}
+
+.discover-intro .section-title {
+    color: var(--color-bg-dark);
+    margin-bottom: 30px;
+}
+
+.discover-intro .body-text {
+    margin: 0 auto;
+}
+
+.experience-block {
+    position: relative;
+    padding: 0;
+    margin: 80px 0;
+}
+
+.exp-bg-band {
+    display: none;
+    /* Hide the old absolute band, we use the content background directly now */
+}
+
+.exp-container {
+    max-width: 100%;
+    /* Full viewport width */
+    margin: 0;
+    display: grid;
+    /* Force absolute perfect symmetry regardless of text length */
+    grid-template-columns: minmax(20px, 1fr) minmax(0, min(50vw - 20px, 600px)) minmax(0, min(50vw - 20px, 600px)) minmax(20px, 1fr);
+    align-items: stretch;
+    height: 480px;
+    /* Matched sleek aspect ratio from new mockup */
+    padding: 0;
+    z-index: 2;
+    position: relative;
+}
+
+/* Left Layout: Image Left, Text Right */
+.layout-left .exp-image {
+    grid-column: 1 / 3;
+    /* Bleeds to left edge */
+    z-index: 2;
+}
+
+.layout-left .exp-content {
+    grid-column: 3 / 4;
+    /* Fits strict right half, leaving gap on right */
+    z-index: 1;
+    background-color: #1C3A5E;
+    /* User requested color */
+    padding: 60px 40px;
+}
+
+/* Right Layout: Image Right, Text Left */
+.layout-right .exp-image {
+    grid-column: 3 / 5;
+    /* Bleeds to right edge */
+    z-index: 2;
+}
+
+.layout-right .exp-content {
+    grid-column: 2 / 3;
+    /* Fits strict left half, leaving gap on left */
+    z-index: 1;
+    background-color: #1C3A5E;
+    /* User requested color */
+    padding: 60px 40px;
+}
+
+.exp-image {
+    display: block;
+    min-width: 0;
+    min-height: 0;
+    /* Allow grid item to shrink smaller than intrinsic image height */
+    overflow: hidden;
+    /* Trap overflowing massive portrait images firmly inside the box */
+}
+
+.exp-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    /* Perfectly match the green box height */
+    object-fit: cover;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.exp-content {
+    color: var(--color-bg-light);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.layout-right .exp-content {
+    order: -1;
+}
+
+.exp-subtitle {
+    display: block;
+    width: 100%;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+    padding-bottom: 10px;
+}
+
+.exp-title {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: var(--color-bg-light);
+}
+
+.exp-content p {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    opacity: 0.9;
+}
+
+.exp-plus-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--color-bg-light);
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.exp-plus-btn:hover {
+    transform: scale(1.1);
+}
+
+.footer-cta {
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.lined-text {
+    border-bottom: 3px solid #3682C9;
+    /* Blue accent line beneath text */
+    padding-bottom: 5px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+/* Light Footer Variation */
+.footer-light {
+    background-color: #B5C695;
+}
+
+.footer-light .footer-heading,
+.footer-light .footer-column p {
+    color: #fff;
+}
+
+.footer-logo-white {
+    max-width: 250px;
+}
+
+/* Restaurant Page Specific Styles */
+.theme-light-blue {
+    background-color: #B9D7EF !important;
+}
+
+.theme-light-blue.exp-content {
+    color: #1C3A5E !important;
+}
+
+.theme-light-blue .exp-title,
+.theme-light-blue .exp-subtitle {
+    color: #1C3A5E !important;
+}
+
+.theme-light-blue .exp-subtitle {
+    border-bottom-color: rgba(28, 58, 94, 0.3) !important;
+}
+
+.restaurant-intro {
+    padding: 80px 40px 40px;
+    background-color: var(--color-bg-light);
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.restaurant-intro .section-title {
+    color: #1C3A5E;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #1C3A5E;
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+.restaurant-intro .body-text {
+    color: #1C3A5E;
+    /* Text in the intro is dark blue */
+    text-align: left;
+}
+
+.restaurant-split {
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 0 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+    background-color: var(--color-bg-light);
+}
+
+.split-col {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.split-col:nth-child(2) {
+    margin-top: 100px;
+    /* Staggered layout */
+}
+
+.split-title {
+    font-size: 2.2rem;
+    color: #1C3A5E;
+    margin-bottom: 20px;
+    font-family: var(--font-heading);
+}
+
+.split-text-block p {
+    color: #1C3A5E;
+    margin-bottom: 15px;
+    line-height: 1.6;
+    font-family: var(--font-body);
+}
+
+.split-image img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.footer-light-blue {
+    background-color: #B9D7EF;
+}
+
+.footer-light-blue .footer-heading,
+.footer-light-blue .footer-column p {
+    color: #1C3A5E;
+}
+
+/* --- Landing Page Overlapping Banners --- */
+.overlap-banner {
+    position: relative;
+    width: 100%;
+    height: 850px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.overlap-title {
+    color: #fff;
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    margin: 60px 80px 40px 80px;
+    max-width: 50%;
+    line-height: 1.2;
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    align-self: flex-start;
+}
+
+.overlap-title.centered {
+    align-self: center;
+    text-align: center;
+    margin: 120px auto;
+}
+
+.overlap-card {
+    background-color: var(--color-bg-light);
+    width: 480px;
+    padding: 50px 45px;
+    position: absolute;
+    bottom: 5vh;
+    color: #1C3A5E;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+.overlap-card p {
+    font-size: 19px;
+    font-weight: 500;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.overlap-card.left {
+    left: 8vw;
+}
+
+.overlap-card.right {
+    right: 8vw;
+}
+
+.overlap-card-title {
+    font-family: var(--font-heading);
+    font-size: 28px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid rgba(28, 58, 94, 0.6);
+    padding-bottom: 15px;
+    display: block;
+    color: #1C3A5E;
+}
+
+.overlap-card .btn-container {
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* --- Navigation / CTA Divider --- */
+.cta-divider {
+    background-color: #1C3A5E;
+    color: #fff;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.cta-divider h2 {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    font-weight: 300;
+    letter-spacing: 1px;
+}
+
+/* --- Rooms Page Elements --- */
+.room-tags {
+    display: inline-block;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 50px;
+    padding: 6px 16px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+.theme-light-blue .room-tags {
+    border-color: rgba(28, 58, 94, 0.4);
+}
+
+.room-book-btn {
+    background: transparent;
+    border: 1px solid var(--color-bg-light);
+    color: var(--color-bg-light);
+    border-radius: 50px;
+    padding: 10px 24px;
+    font-family: var(--font-body);
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.room-book-btn:hover {
+    background: var(--color-bg-light);
+    color: #1C3A5E;
+}
+
+.theme-light-blue .room-book-btn {
+    border-color: #1C3A5E;
+    color: #1C3A5E;
+}
+
+.theme-light-blue .room-book-btn:hover {
+    background: #1C3A5E;
+    color: var(--color-bg-light);
+}
+
+/* --- Dark Footer Override --- */
+.footer-dark {
+    background-color: #1C3A5E;
+    color: var(--color-bg-light);
+}
+
+.footer-dark .footer-heading {
+    color: var(--color-bg-light);
+}
+
+.footer-dark .footer-logo {
+    filter: brightness(0) invert(1);
+}
+
+/* Discover Section Landingpage */
+.discover-section {
+    background-color: #1C3A5E;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.discover-title {
+    color: var(--color-bg-light);
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    font-weight: 300;
+    margin-bottom: 60px;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    background-color: var(--color-bg-light);
+    width: 320px;
+    transition: transform 0.3s ease;
+}
+
+.image-box {
+    width: 100%;
+    height: 380px;
+    overflow: hidden;
+}
+
+.image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card .label {
+    padding: 25px 0;
+    color: #1C3A5E;
+    font-size: 1.2rem;
+    font-family: var(--font-heading);
+    letter-spacing: 2px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+    .menu-overlay.active {
+        flex-direction: column;
+    }
+
+    .menu-right {
+        flex: 1;
+    }
+
+    .restaurant-card {
+        right: auto;
+        bottom: 20px;
+        width: 95%;
+    }
+
+    .site-footer {
+        flex-direction: column;
+    }
+
+    .footer-logo-col {
+        justify-content: flex-start;
+        margin-top: 20px;
+    }
+
+    .exp-container {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+    }
+
+    .layout-right .exp-container {
+        flex-direction: column;
+    }
+
+    .layout-left .exp-content,
+    .layout-right .exp-content {
+        padding: 40px 20px;
+    }
+
+    .experience-block {
+        padding: 0;
+        margin: 40px 0;
+    }
+
+    .restaurant-split {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        margin: 40px auto;
+    }
+
+    .split-col:nth-child(2) {
+        margin-top: 0;
+    }
+}
+
+/* --- Discover Page Specific Palette --- */
+.discover-page .layout-left .exp-content {
+    background-color: #596237 !important; /* Dark Green */
+}
+
+.discover-page .layout-right .exp-content {
+    background-color: #C2CF90 !important; /* Light Green */
+}
+
+/* Fix text contrast for light green background */
+.discover-page .layout-right .exp-content .exp-title,
+.discover-page .layout-right .exp-content .exp-subtitle,
+.discover-page .layout-right .exp-content p {
+    color: #1C3A5E !important; /* Dark Navy for readability */
+}
+
+.discover-page .layout-right .exp-content .exp-subtitle {
+    border-bottom-color: rgba(28, 58, 94, 0.4) !important;
+}
+
+/* --- About Us Page Specific --- */
+.about-image-full {
+    width: 100%;
+    margin-bottom: 0;
+}
+
+.about-image-full img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* --- Map Page Specific --- */
+.map-page-header {
+    background-color: #C2CF90;
+    padding: 15vh 40px 100px 40px;
+    text-align: center;
+}
+
+.map-address-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    max-width: 1200px;
+    margin: 60px auto 0 auto;
+    align-items: center;
+    text-align: left;
+}
+
+.map-image-container img {
+    width: 100%;
+    height: auto;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+}
+
+.map-address-text {
+    font-size: 16px;
+    letter-spacing: 1px;
+    color: #153257;
+    line-height: 1.8;
+}
+
+.assistance-section {
+    background-color: #C2CF90;
+    padding: 100px 40px;
+    text-align: center;
+}
+
+.assistance-card {
+    background-color: #fff;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 60px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+}
+
+.assistance-card h2 {
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+@media (max-width: 768px) {
+    .map-address-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        text-align: center;
+    }
+}
+
+/* --- Specific Footer Variants --- */
+.footer-light {
+    background-color: #FFFDED !important;
+    color: var(--color-blue-dark) !important;
+}
+
+.footer-light .footer-heading,
+.footer-light p {
+    color: var(--color-blue-dark) !important;
+}
+
+.footer-light .footer-logo {
+    filter: none !important;
+}

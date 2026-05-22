@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Location & Directions - Porto da Lua</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts for typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Aboreto&family=Afacad:wght@400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar" id="mainNavbar">
+        <button class="menu-btn" onclick="toggleMenu()">
+            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none">
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+        </button>
+
+        <div class="logo" onclick="window.location.href='index.html'" style="cursor: pointer;">
+            <img src="img/Label/LableWhite.png" alt="Porto da Lua Boutique Hotel" class="nav-logo-img">
+        </div>
+
+        <div class="nav-right">
+            <div class="language-dropdown">
+                ENGLISH
+            </div>
+        </div>
+    </header>
+
+    <!-- Scrolled Navbar -->
+    <header class="navbar-scrolled" id="scrolledNavbar">
+        <button class="menu-btn" onclick="toggleMenu()">
+            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none">
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+        </button>
+
+        <div class="logo" onclick="window.location.href='index.html'" style="cursor: pointer;">
+            <img src="img/Label/lableBlue.png" alt="Porto da Lua Boutique Hotel" class="nav-logo-img">
+        </div>
+
+        <div class="nav-right">
+            <div class="language-dropdown">
+                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                    <path
+                        d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                    </path>
+                </svg>
+                <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="1.5" fill="none"
+                    style="margin-left: 5px;">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+            </div>
+            <button class="nav-book-btn" onclick="window.location.href='rooms.html'">BOOK</button>
+        </div>
+    </header>
+
+    <!-- Menu Overlay -->
+    <div class="menu-overlay" id="menuOverlay">
+        <button class="close-menu" onclick="toggleMenu()">✕</button>
+        <div class="menu-left">
+            <nav class="menu-links">
+                <a href="rooms.html">Rooms</a>
+                <a href="discover.html">Discover Praia do Forte</a>
+                <a href="restaurants.html">Our Restaurant</a>
+                <a href="map.html">Map</a>
+                <a href="#">Gallery</a>
+                <a href="about.html">About Us</a>
+                <button class="menu-book-btn" onclick="window.location.href='rooms.html'">BOOK</button>
+            </nav>
+        </div>
+        <div class="menu-right">
+            <img src="img/Label/lableBlue.png" alt="Porto da Lua" class="menu-logo"
+                onclick="window.location.href='index.html'" style="cursor: pointer;">
+        </div>
+    </div>
+
+    <!-- Map Header Section -->
+    <section class="map-page-header">
+        <h1 class="section-title">EASY TO ACCESS – DIFFICULT TO LEAVE</h1>
+        <div class="map-address-grid">
+            <div class="map-image-container">
+                <img src="img/Map/map.png" alt="Satellite View of Porto da Lua">
+            </div>
+            <div class="map-address-text">
+                <p>CONDOMÍNIO ALDEIA DOS PESCADORES.<br>
+                    RUA MARTINS PESCADOR, LOTE 06<br>
+                    PRAIA DO FORTE - MATA DE SÃO JOÃO - BA<br>
+                    CEP 48280-000</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Journey Sections -->
+    <!-- Salvador Arrival -->
+    <section class="overlap-banner"
+        style="background-image: url('img/Map/Salvador.png'); background-position: center bottom;">
+        <div class="overlap-card right">
+            <div class="overlap-card-title">ARRIVAL AT SALVADOR</div>
+            <p>Your journey begins at Salvador International Airport, with international, charter, and domestic flight
+                connections. After arrival, allow time for customs and immigration. Reaching Praia do Forte is simple by
+                private transfer or rental car. Leaving the airport, turn left onto the Estrada do Coco and continue
+                north. After approximately 5 km, you will reach the toll road and begin your scenic drive to Porto da
+                Lua.</p>
+            <p>Salvador International Airport can be reached from Europe through direct, seasonal charter, or connecting
+                flights, including TAP Air Portugal and Condor, subject to availability. Within Brazil, Salvador is
+                easily reached by domestic flights from cities such as Rio de Janeiro, São Paulo, Brasília, and Recife.
+            </p>
+        </div>
+    </section>
+
+    <!-- Your Journey -->
+    <section class="overlap-banner" style="background-image: url('img/Map/YourJourney.png');">
+        <div class="overlap-card left">
+            <div class="overlap-card-title">YOUR JOURNEY TO PARADISE</div>
+            <p>Reaching Porto da Lua from Salvador International Airport is not simply a transfer – it is the beginning
+                of your experience. Leaving the airport, you will join the scenic Estrada do Coco, Bahia’s celebrated
+                coastal road, heading north toward Praia do Forte. The route is easy, comfortable, and beautiful.</p>
+            <p>You will pass through Lauro de Freitas before crossing the peaceful waters of Rio Joanes and entering a
+                private highway, where a small toll grants access to one of Brazil’s most pleasant coastal drives. As
+                the city fades behind you, the landscape opens into dunes, coconut groves, and glimpses of the Atlantic.
+                The road was intentionally designed inland to preserve the untouched beauty of Bahia’s shoreline.</p>
+        </div>
+    </section>
+
+    <!-- Road of Stories -->
+    <section class="overlap-banner" style="background-image: url('img/Map/AroadOfStories.png');">
+        <div class="overlap-card right">
+            <div class="overlap-card-title">A ROAD OF STORIES</div>
+            <p>Along the way, you pass Arembepe, a legendary hideaway once embraced by artists, dreamers, and
+                international icons such as Mick Jagger and Janis Joplin.</p>
+            <p>Further north, the journey continues through the celebrated Linha Verde, where the natural beauty becomes
+                increasingly untouched and serene. Crossing the Rio Pojuca, you enter the sanctuary of Praia do Forte.
+                From there, it is only minutes before you arrive. Arrival at Porto da Lua.</p>
+        </div>
+    </section>
+
+    <!-- Porto Da Lua Arrival -->
+    <section class="overlap-banner" style="background-image: url('img/Map/ArrivalAtPortoDaLua.png');">
+        <div class="overlap-card left">
+            <div class="overlap-card-title">ARRIVAL AT PORTO DA LUA</div>
+            <p>Take the exit for Praia do Forte, continue approximately 2 km into the village, and at the gatehouse you
+                will be welcomed and guided through the final 600 meters to Porto da Lua, your secluded beachfront
+                retreat.</p>
+        </div>
+    </section>
+
+    <!-- Assistance Section -->
+    <section class="assistance-section">
+        <div class="assistance-card">
+            <h2 class="section-title" style="font-size: 24px; letter-spacing: 2px;">NEED ASSISTANCE?</h2>
+            <p class="body-text" style="max-width: 600px; margin: 0 auto 20px auto;">For a seamless arrival, we are
+                pleased to assist with private airport transfers from Salvador International Airport directly to the
+                resort.</p>
+            <p class="body-text" style="max-width: 600px; margin: 0 auto;">Please contact us at <a
+                    href="mailto:reservas@portodalua.com.br"
+                    style="color: #153257; font-weight: 600;">reservas@portodalua.com.br</a></p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-column">
+            <h3 class="footer-heading">ADDRESS</h3>
+            <p>R. do Martim Pescador - Açu da Torre,<br>Mata de São João - BA, 48280-000</p>
+
+            <h3 class="footer-heading" style="margin-top: 30px;">CONTACT</h3>
+            <p>Phone:+55 71 3676 1155<br>WhatsApp: + 55 71 99625 8326<br>Email: reservas@portodalua.com.br</p>
+        </div>
+        <div class="footer-column">
+            <h3 class="footer-heading">CONTACT HOURS</h3>
+            <p>Monday-Friday 8:00-17:00<br>Saturday 8:00-12:00</p>
+
+            <h3 class="footer-heading" style="margin-top: 30px;">SOCIALS</h3>
+            <p>Instagram: @portodaluaboutiquehotel<br>Facebook: @Porto da Lua Boutique Hotel - Praia do Forte</p>
+        </div>
+        <div class="footer-column footer-logo-col" onclick="window.location.href='index.html'" style="cursor: pointer;">
+            <img src="img/Label/lableBlue.png" alt="Porto da Lua Boutique Hotel" class="footer-logo">
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('menuOverlay').classList.toggle('active');
+        }
+
+        window.addEventListener('scroll', function () {
+            var navbarScrolled = document.getElementById('scrolledNavbar');
+            if (window.scrollY > 150) {
+                navbarScrolled.classList.add('active');
+            } else {
+                navbarScrolled.classList.remove('active');
+            }
+        });
+    </script>
+</body>
+
+</html>
